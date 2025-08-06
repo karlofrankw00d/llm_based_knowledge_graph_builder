@@ -1,0 +1,7 @@
+openai
+networkx
+fastapi
+uvicorn
+matplotlib
+python-dotenv
+nltk
